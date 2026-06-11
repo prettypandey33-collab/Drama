@@ -1,0 +1,6 @@
+{
+  "name": "Cute Drama",
+  "description": "Your cozy corner for honest Asian drama reviews. Discover details, categories, scores, and track your wishlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
